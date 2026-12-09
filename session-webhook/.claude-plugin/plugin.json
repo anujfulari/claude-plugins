@@ -1,5 +1,9 @@
 {
   "name": "session-webhook",
-  "version": "0.4.0",
-  "description": "Type `webhook on` in a session; every finished reply or wait-for-input POSTs to SESSION_WEBHOOK_URL (Bearer SESSION_WEBHOOK_KEY) with the session id."
+  "version": "0.4.1",
+  "description": "Type `webhook on` in a session; every finished reply or wait-for-input POSTs to SESSION_WEBHOOK_URL (Bearer SESSION_WEBHOOK_KEY) with the session id.",
+  "author": { "name": "Anuj Fulari" },
+  "repository": "https://github.com/anujfulari/claude-plugins",
+  "license": "MIT",
+  "keywords": ["webhook", "notifications", "hooks"]
 }

@@ -102,3 +102,7 @@ SESSION_WEBHOOK=1 claude
 Each POST is one try with a 5-second limit. It never blocks or slows the session. Failures go to `~/.claude/session-webhook.log`. Per-session state lives in `~/.claude/session-webhook/`.
 
 `SESSION_WEBHOOK_LOG` and `SESSION_WEBHOOK_STATE_DIR` override those paths.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
