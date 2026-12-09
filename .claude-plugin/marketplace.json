@@ -1,7 +1,16 @@
 {
   "name": "anujfulari-plugins",
-  "owner": { "name": "Anuj Fulari" },
+  "owner": {
+    "name": "Anuj Fulari"
+  },
   "plugins": [
-    { "name": "session-webhook", "source": "./session-webhook", "description": "POST to a webhook when a session finishes a reply or waits for input" }
-  ]
+    {
+      "name": "session-webhook",
+      "source": "./session-webhook",
+      "description": "POST to a webhook when a session finishes a reply or waits for input"
+    }
+  ],
+  "metadata": {
+    "description": "Claude Code plugins by Anuj Fulari"
+  }
 }
