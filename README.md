@@ -8,6 +8,17 @@ Turn it on in a Claude Code session, and the session POSTs to a webhook every ti
 
 It is off in every session until you turn it on. Needs Node 18 or later. Works on Windows, macOS and Linux.
 
+**In short:** once it's installed and set up, type these straight into the Claude Code prompt, in the terminal or the desktop app:
+
+```
+webhook status      # is this session sending, and where?
+webhook on          # start sending to your default webhook
+webhook on 1        # start sending to webhook 1
+webhook off         # stop
+```
+
+Claude Code shows the answer as "blocked by hook". That's expected: the plugin answers these itself, so they never reach the model and cost nothing.
+
 ### Install
 
 ```
@@ -71,10 +82,10 @@ SESSION_WEBHOOK=1 claude
 ```json
 {
   "event": "Stop",
-  "session_id": "f4f80ba0-…",
+  "session_id": "3b9d2c71-…",
   "cwd": "/path/to/project",
   "git_branch": "main",
-  "transcript_path": "/home/you/.claude/projects/…/f4f80ba0-….jsonl",
+  "transcript_path": "/home/you/.claude/projects/…/3b9d2c71-….jsonl",
   "message": "the last reply, up to 2,000 characters",
   "machine": "your OS username",
   "timestamp": "2026-12-10T09:00:00.000Z"
